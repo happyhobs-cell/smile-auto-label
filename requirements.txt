@@ -1,4 +1,4 @@
-
 streamlit
 pandas
-refuel-autolabel
+git+https://github.com/refuel-ai/autolabel.git
+
